@@ -24,7 +24,7 @@ Applicabile a Enterprise e Teams.
 
 Adobe Admin Console è una posizione centrale per la gestione delle adesioni Adobe in tutta l’organizzazione. Puoi utilizzarlo per gestire licenze, utenti e pagamenti. Vai qui per [accedere ad Admin Console](https://adminconsole.adobe.com). Per ulteriori informazioni, vedi il seguente [video](https://helpx.adobe.com/it/enterprise/using/admin-console.html).
 
-Ogni scheda di Admin Console consente di eseguire varie attività. Seleziona il nome della scheda collegata (la prima parola di ciascun elemento) per passare a quella sezione.
+Ogni scheda di Admin Console consente di eseguire varie attività. Select il nome della scheda collegata (la prima parola di ciascun elemento) per passare a tale sezione.
 
 - [Panoramica](#overview): visualizza un riepilogo delle licenze acquistate e le azioni rapide per configurare l&#39;organizzazione.
 - [Prodotti](#products): assegna licenze a utenti e gruppi. In qualità di cliente Enterprise, puoi gestire i profili di prodotto.
@@ -41,13 +41,13 @@ Se non riesci ad accedere ad Admin Console, consulta [Risolvere i problemi di ac
 
 La scheda **[!UICONTROL Panoramica]** visualizza in modo efficiente un&#39;ampia gamma di informazioni sulle licenze dei prodotti. Mostra lo stato delle licenze nel piano, ovvero il numero di licenze assegnate rispetto al totale delle licenze disponibili. Sono inoltre disponibili alcuni collegamenti rapidi per aggiungere utenti e amministratori.
 
-## Seleziona la tua organizzazione
+## Select la tua organizzazione
 
 Un amministratore può appartenere a più organizzazioni. Se una società dispone di più società affiliate che esistono come organizzazioni separate o se ogni società affiliata dispone di un contratto di licenza separato, è possibile assegnare lo stesso amministratore a tutte le società.
 
 Se sei un amministratore per più organizzazioni, puoi cambiare organizzazione utilizzando il selettore organizzazione. L&#39;organizzazione selezionata è contrassegnata da un segno di spunta verde accanto al nome dell&#39;organizzazione.
 
-![Admin Console Seleziona la tua organizzazione](assets/admin-console-select-your-org.png "Selettore organizzazione")
+![Admin Console Select tua organizzazione](assets/admin-console-select-your-org.png "Selettore organizzazione")
 
 Se l’organizzazione fa parte di un Global Admin Console, accanto al nome dell’organizzazione viene visualizzata un’icona di gerarchia. Puoi anche visualizzare il percorso dell’organizzazione e determinare la posizione dell’organizzazione all’interno della gerarchia. Ad esempio, nella schermata, l’amministratore è membro di un’organizzazione di livello superiore e le organizzazioni figlie hanno un percorso Global Admin Console come Organizzazione padre > Organizzazione figlio, in cui l’organizzazione figlie è nidificata sotto l’organizzazione padre. In questo contesto, ogni organizzazione nel percorso è un Adobe Admin Console; un&#39;organizzazione figlio è un Admin Console figlio nella gerarchia.
 

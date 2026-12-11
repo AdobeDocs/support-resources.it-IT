@@ -25,7 +25,7 @@ topic_v2:
 source-git-commit: a4ba265c36bd4ba6c7c563879834f2c59fdc58a4
 workflow-type: tm+mt
 source-wordcount: '1045'
-ht-degree: 1%
+ht-degree: 2%
 ---
 # Aggiornare i criteri dell’organizzazione in Global Admin Console
 
@@ -47,9 +47,9 @@ Ad esempio, se il criterio **Domini attestazione** è impostato su *non consenti
 Per modificare i criteri di un&#39;organizzazione, eseguire le operazioni seguenti:
 
 1. In Global Admin Console, [seleziona un&#39;organizzazione](https://helpx.adobe.com/it/enterprise/global-admin-console/overview.html) da modificare, quindi passa alla scheda **[!UICONTROL Criteri]**.
-1. Seleziona l’opzione per il criterio pertinente per consentirlo o disattivarlo. È inoltre possibile bloccare un criterio in modo che solo un amministratore globale dell&#39;[organizzazione selezionata](https://helpx.adobe.com/it/enterprise/global-admin-console/overview.html) o la relativa organizzazione padre possa modificarlo o sbloccarlo.
+1. Select consente di attivare o disattivare i criteri pertinenti. È inoltre possibile bloccare un criterio in modo che solo un amministratore globale dell&#39;[organizzazione selezionata](https://helpx.adobe.com/it/enterprise/global-admin-console/overview.html) o la relativa organizzazione padre possa modificarlo o sbloccarlo.
 1. Per bloccare un criterio, selezionare l&#39;icona **[!UICONTROL Blocca]** ![Blocca](./assets/lock.png). Passando il mouse sul blocco viene visualizzato il nome dell&#39;organizzazione selezionata. Ulteriori informazioni sui [blocchi dei criteri](#policy-locks).
-1. Seleziona **[!UICONTROL Rivedi modifiche in sospeso]** dopo aver completato la modifica delle organizzazioni. Dopo la revisione, seleziona **[!UICONTROL Invia modifiche]** per [eseguirle](https://helpx.adobe.com/it/enterprise/global-admin-console/execute-jobs.html).
+1. Select **[!UICONTROL Rivedi le modifiche in sospeso]** dopo aver completato la modifica delle organizzazioni. Dopo la revisione, seleziona **[!UICONTROL Invia modifiche]** per [eseguirle](https://helpx.adobe.com/it/enterprise/global-admin-console/execute-jobs.html).
 
 ## Blocchi dei criteri {#policy-locks}
 
@@ -65,7 +65,7 @@ Se Elissa, l&#39;amministratore globale della *Divisione Acme*, crea organizzazi
 
 ### Gestione dell’organizzazione
 
-| Nome criterio | Descrizione |
+| Nome del criterio | Descrizione |
 | --- | --- |
 | **Crea organizzazioni figlio** | Consente agli amministratori globali di creare organizzazioni figlio. Se *off*, non è possibile creare organizzazioni figlio. |
 | **Rinomina organizzazione** | Se consentito, un amministratore globale o di sistema può rinominare l’organizzazione. Controlla anche la modifica del paese dell’organizzazione. È inoltre possibile modificare il percorso di un&#39;organizzazione indipendentemente da questa impostazione dei criteri se un&#39;organizzazione padre viene rinominata o se l&#39;organizzazione o un predecessore dell&#39;organizzazione è rigenitore. |
@@ -73,7 +73,7 @@ Se Elissa, l&#39;amministratore globale della *Divisione Acme*, crea organizzazi
 
 ### Gestione amministratore
 
-| Nome criterio | Descrizione |
+| Nome del criterio | Descrizione |
 | --- | --- |
 | **Aggiungi o elimina amministratori** | Consente agli amministratori globali di aggiungere nuovi amministratori a un’organizzazione. Se *off*, non è possibile aggiungere nuovi amministratori. |
 | **Eredita gli amministratori di sistema dal padre quando viene creata l&#39;organizzazione figlio** | Quando gli amministratori globali creano nuove organizzazioni figlie, gli amministratori di sistema del padre diventano automaticamente amministratori di sistema della nuova organizzazione. Il criterio è *off* per impostazione predefinita. |
@@ -81,7 +81,7 @@ Se Elissa, l&#39;amministratore globale della *Divisione Acme*, crea organizzazi
 
 ### Gestione degli utenti
 
-| Nome criterio | Descrizione |
+| Nome del criterio | Descrizione |
 | --- | --- |
 | **Eredita utenti da directory gestite dall&#39;organizzazione padre** | Il criterio deve essere attivato *il* e attivo prima di creare la nuova organizzazione figlio. Quando viene creata un’organizzazione figlio, gli utenti dell’organizzazione padre vengono resi disponibili come utenti nell’organizzazione figlio. In altre parole, questo criterio imposta automaticamente una relazione di trust tra l&#39;elemento padre e l&#39;elemento figlio quando viene creato il nuovo elemento figlio all&#39;interno della CAG. Per le organizzazioni esistenti, tutte le relazioni di trust precedenti all&#39;aggiunta alla CAG rimarranno una volta inserite nella CAG. Se non sono presenti relazioni di trust, è necessario seguire il processo di richiesta di trust abituale. Per il successo di questo criterio, l&#39;amministratore globale che crea la nuova organizzazione deve essere anche un amministratore di sistema dell&#39;organizzazione padre con il dominio richiesto. In caso contrario, la relazione di trust tra domini non verrà ereditata nell’organizzazione appena creata. |
 | **Aggiungi utenti Adobe ID** | Se questa opzione è impostata, l’organizzazione non può aggiungere utenti di tipo Adobe ID tramite Admin Console, User Management API (UMAPI) né il meccanismo di sincronizzazione. |
@@ -89,20 +89,20 @@ Se Elissa, l&#39;amministratore globale della *Divisione Acme*, crea organizzazi
 
 ### Imposizione di directory e domini
 
-| Nome criterio | Descrizione |
+| Nome del criterio | Descrizione |
 | --- | --- |
 | **Domini attestazione** | Se questa opzione è impostata, gli amministratori di sistema possono richiedere i domini su Admin Console. |
 | **Modifica configurazione identità** | Se questa opzione è impostata, gli amministratori di sistema possono modificare la configurazione dell’identità utente in Admin Console. |
 
 ### Allocazione prodotti
 
-| Nome criterio | Descrizione |
+| Nome del criterio | Descrizione |
 | --- | --- |
 | **Gestisci prodotti** | Consente agli amministratori globali di aggiungere o rimuovere prodotti e modificare le sovvenzioni per le risorse dei prodotti. |
 
 ### Condivisione di risorse
 
-| Nome criterio | Descrizione |
+| Nome del criterio | Descrizione |
 | --- | --- |
 | **L&#39;amministratore del sistema o dell&#39;archiviazione può modificare le impostazioni di condivisione delle risorse** | Se consentito, gli amministratori di sistema e di storage possono modificare le impostazioni di condivisione delle risorse, inclusi i contatti di sicurezza, le regole per le password e le regole di archiviazione. |
 | **Eredita criterio di condivisione da un elemento padre quando viene creata un&#39;organizzazione** | Se consentite, le impostazioni di condivisione delle risorse vengono ereditate dall&#39;elemento padre quando viene creata un&#39;organizzazione figlio. Le impostazioni di condivisione delle risorse includono contatti di sicurezza, criteri per le password e criteri di archiviazione. Questo vale solo per le organizzazioni appena create al momento della creazione. È impostata su un elemento padre e influisce sulla creazione di organizzazioni figlio sotto tale elemento padre. |

@@ -75,7 +75,7 @@ Per aggiungere o invitare un amministratore:
    >* Le opzioni di questa schermata dipendono dall’account e dal ruolo di amministratore. Puoi assegnare gli stessi privilegi che hai o i privilegi per un ruolo sotto il tuo nella gerarchia.
    >* In qualità di amministratore di sistema di un team, puoi assegnare un solo ruolo amministratore: amministratore di sistema.
 
-1. Seleziona uno o più ruoli di amministratore.
+1. Select: uno o più ruoli di amministratore.
 1. Per i tipi di amministratore come Amministratore prodotto, Amministratore profilo prodotto e Amministratore gruppo utenti, seleziona rispettivamente prodotti, profili e gruppi specifici.
 
    >[!NOTE]
