@@ -36,7 +36,7 @@ La gerarchia amministrativa può essere utilizzata per soddisfare i requisiti sp
 
 >[!NOTE]
 >
->La gerarchia amministrativa non si applica ai clienti dei team. I clienti Team hanno un solo ruolo di **Amministratore di sistema**. Il proprietario del contratto (_precedentemente denominato **Amministratore principale**&#x200B;_) è l&#39;amministratore di sistema con accesso ai dettagli del contratto e alla cronologia di fatturazione. Se sei il proprietario del contratto corrente, puoi nominare un amministratore di sistema esistente (_ precedentemente denominato **amministratore secondario**&#x200B;_) come proprietario del contratto.
+>La gerarchia amministrativa non si applica ai clienti dei team. I clienti Team hanno un solo ruolo di **Amministratore di sistema**. Il proprietario del contratto (_precedentemente denominato **Amministratore principale**_) è l&#39;amministratore di sistema con accesso ai dettagli del contratto e alla cronologia di fatturazione. Se sei il proprietario del contratto corrente, puoi nominare un amministratore di sistema esistente (_ precedentemente denominato **amministratore secondario**_) come proprietario del contratto.
 
 ![immagine amministratore](../assets/storage_admin.png)
 
@@ -75,7 +75,7 @@ Per aggiungere o invitare un amministratore:
    >* Le opzioni di questa schermata dipendono dall’account e dal ruolo di amministratore. Puoi assegnare gli stessi privilegi che hai o i privilegi per un ruolo sotto il tuo nella gerarchia.
    >* In qualità di amministratore di sistema di un team, puoi assegnare un solo ruolo amministratore: amministratore di sistema.
 
-1. Seleziona uno o più ruoli di amministratore.
+1. Select: uno o più ruoli di amministratore.
 1. Per i tipi di amministratore come Amministratore prodotto, Amministratore profilo prodotto e Amministratore gruppo utenti, seleziona rispettivamente prodotti, profili e gruppi specifici.
 
    >[!NOTE]
