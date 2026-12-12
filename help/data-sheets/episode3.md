@@ -13,4 +13,4 @@ ht-degree: 100%
 ---
 # Il podcast di Ultimate Success - Episodio 3
 
->[!VIDEO](https://video.tv.adobe.com/v/3428675?quality=12learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3451454?captions=ita&quality=12learn=on)
