@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 4b28824c942028c3152a2b59f15bcde436a91185
+source-git-commit: f7e3b5a715c00225ec53f37866b80e65a10aaf5a
 workflow-type: tm+mt
 source-wordcount: '218'
 ht-degree: 0%
@@ -36,4 +36,3 @@ Nella guida viene inoltre illustrato come **[!UICONTROL l&#39;amministratore del
 - **[Adobe Admin Console](adobe-admin-console/admin-console-overview.md)** - Amministrazione per le organizzazioni e Global Admin Console: ruoli, utenti, prodotti, criteri, reporting e attività correlate.
 - **[Supporto di Adobe Commerce](adobe-commerce-support/adobe-commerce-support-overview.md)**: supporto di Commerce in Experience League, oltre ad articoli su strumenti, operazioni cloud, sicurezza e applicazione di patch, ticket practice, privacy e ciclo di vita della piattaforma.
 - **[Supporto Adobe Workfront](faq.md)** — Domande frequenti per Adobe Business Platform e Admin Console in un contesto Workfront.
-
