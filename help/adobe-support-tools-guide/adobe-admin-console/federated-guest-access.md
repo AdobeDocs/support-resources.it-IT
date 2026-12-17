@@ -36,7 +36,7 @@ ht-degree: 1%
 
 Federated Guest Access consente agli amministratori aziendali di integrare i lavoratori esterni di agenzie, fornitori e consulenze in Adobe Admin Console con gli stessi standard di SSO e sicurezza che si applicano ai dipendenti interni.
 
->[!Iimportante]
+>[ !Iimportante]
 >
 >L’accesso come ospite federato è disponibile solo per le organizzazioni che hanno acquistato un piano aziendale direttamente da Adobe e dispongono di almeno una directory federata attiva. Se l&#39;organizzazione soddisfa questi criteri ma la funzionalità non è disponibile in Admin Console, contattare il [Supporto Adobe](https://adminconsole.adobe.com/support).
 
@@ -56,7 +56,7 @@ Agli ospiti federati possono essere assegnati solo i seguenti prodotti:
 - GenStudio
 - Workfront
 
-L&#39;assegnazione di qualsiasi altro prodotto a un guest federato [ non riesce senza utilizzare una licenza](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html). Per fornire ai partner esterni altri prodotti, utilizza un [metodo di onboarding alternativo](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html) che fornisca i diritti di licenza corretti.
+L&#39;assegnazione di qualsiasi altro prodotto a un guest federato [&#x200B; non riesce senza utilizzare una licenza](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html). Per fornire ai partner esterni altri prodotti, utilizza un [metodo di onboarding alternativo](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html) che fornisca i diritti di licenza corretti.
 
 ## Vantaggi dell’accesso come ospite federato
 
