@@ -56,7 +56,7 @@ Agli ospiti federati possono essere assegnati solo i seguenti prodotti:
 - GenStudio
 - Workfront
 
-L&#39;assegnazione di qualsiasi altro prodotto a un guest federato [&#x200B; non riesce senza utilizzare una licenza](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html). Per fornire ai partner esterni altri prodotti, utilizza un [metodo di onboarding alternativo](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html) che fornisca i diritti di licenza corretti.
+L&#39;assegnazione di qualsiasi altro prodotto a un guest federato [&#x200B; non riesce senza utilizzare una licenza](https://helpx.adobe.com/it/business/enterprise/products-entitlements/manage-products/assign-products.html). Per fornire ai partner esterni altri prodotti, utilizza un [metodo di onboarding alternativo](https://helpx.adobe.com/it/business/enterprise/users/users-and-groups/manage-users-individually.html) che fornisca i diritti di licenza corretti.
 
 ## Vantaggi dell’accesso come ospite federato
 
@@ -121,9 +121,9 @@ Prima del primo accesso, ogni ospite federato completa una verifica una tantum. 
 
 L’onboarding di ospiti federati rispecchia l’onboarding degli utenti federati regolari:
 
-- **Imposta domini:** amministratori [configura domini guest](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html) in Admin Console.
+- **Imposta domini:** amministratori [configura domini guest](https://helpx.adobe.com/it/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html) in Admin Console.
 - **Aggiungi utenti:** i guest federati vengono aggiunti nello stesso modo dei normali utenti federati.
-- **Assegna prodotti:** I prodotti sono [assegnati](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html) allo stesso modo, ma è possibile assegnare solo [prodotti supportati](#supported-products). I prodotti non supportati, come ad esempio Photoshop, hanno esito negativo senza richiedere licenze.
+- **Assegna prodotti:** I prodotti sono [assegnati](https://helpx.adobe.com/it/business/enterprise/products-entitlements/manage-products/assign-products.html) allo stesso modo, ma è possibile assegnare solo [prodotti supportati](#supported-products). I prodotti non supportati, come ad esempio Photoshop, hanno esito negativo senza richiedere licenze.
 - **Invia inviti alla collaborazione:** Le e-mail di invito includono il nome dell&#39;organizzazione proprietaria della risorsa o dell&#39;istanza, il che riduce la confusione quando gli utenti passano a un altro profilo o account.
 
 Per semplificare l’esperienza di accesso del guest federato, è consigliabile fornire collegamenti di accesso specifici per le directory. Puoi trovare i collegamenti di accesso in Admin Console:
@@ -138,7 +138,7 @@ Qualsiasi utente nella directory può utilizzare questi collegamenti di accesso,
 
 Al primo accesso, gli ospiti federati verificano il proprio indirizzo e-mail e il consenso per partecipare all’organizzazione che invita. Dopo di che, effettuano l’accesso tramite l’IdP dell’azienda che invita, come i dipendenti, compreso l’accesso avviato dall’IdP.
 
-L’immissione di un indirizzo e-mail nella pagina di accesso standard di Adobe non determina l’apertura di un account guest federato. Utilizza invece l&#39;[accesso avviato da IdP](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html) o un collegamento di accesso dell&#39;amministratore.
+L’immissione di un indirizzo e-mail nella pagina di accesso standard di Adobe non determina l’apertura di un account guest federato. Utilizza invece l&#39;[accesso avviato da IdP](https://helpx.adobe.com/it/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html) o un collegamento di accesso dell&#39;amministratore.
 
 Quando un indirizzo e-mail è collegato a più account Adobe, il commutatore dell’account li elenca tutti dopo l’accesso. A differenza del cambio di profilo, il cambio di account richiede la riautenticazione perché ogni account dispone di un proprio metodo di federazione o autenticazione.
 
@@ -167,9 +167,9 @@ Il dominio esterno che stai tentando di aggiungere potrebbe non riuscire durante
 
 Se hai già effettuato l’onboarding di partner esterni nella tua organizzazione, aggiorna tali account anziché creare nuovi account guest federati. In questo modo si evita la perdita di risorse o dati.
 
-Se hai aggiunto partner esterni utilizzando i loro indirizzi e-mail originali, devi aggiornare i loro account di autenticazione. Vedi [Cambia tipo di identità dell&#39;utente](https://helpx.adobe.com/business/enterprise/manage-users/switch-user-identity.html).
+Se hai aggiunto partner esterni utilizzando i loro indirizzi e-mail originali, devi aggiornare i loro account di autenticazione. Vedi [Cambia tipo di identità dell&#39;utente](https://helpx.adobe.com/it/business/enterprise/manage-users/switch-user-identity.html).
 
-Se hai aggiunto partner esterni come Federated ID a un indirizzo e-mail diverso con il dominio richiesto, devi aggiornare i loro indirizzi e-mail. Per ulteriori informazioni, vedere [Modifica dettagli utente](https://helpx.adobe.com/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html).
+Se hai aggiunto partner esterni come Federated ID a un indirizzo e-mail diverso con il dominio richiesto, devi aggiornare i loro indirizzi e-mail. Per ulteriori informazioni, vedere [Modifica dettagli utente](https://helpx.adobe.com/it/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html).
 
 **Perché l&#39;assegnazione del prodotto non riesce per i miei ospiti federati?**
 
