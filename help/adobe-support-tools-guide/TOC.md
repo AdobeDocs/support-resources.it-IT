@@ -6,9 +6,9 @@ feature: Support
 type: Documentation
 index: true
 role: User, Admin
-source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
+source-git-commit: 43b0664b845b020bcd390bc77606df98bd7f6f37
 workflow-type: tm+mt
-source-wordcount: '403'
+source-wordcount: '411'
 ht-degree: 2%
 ---
 # Guida al supporto e agli strumenti di Adobe {#adobe-support-tools-guide}
@@ -49,6 +49,8 @@ ht-degree: 2%
   - [Scaricare i registri di audit ed esportare i rapporti](adobe-admin-console/download-audit-logs-and-export-reports.md)
   - [Migrare gli utenti esistenti a Adobe Admin Console](adobe-admin-console/migrate-existing-users-to-the-adobe-admin-console.md)
   - [Migrazione della gestione degli utenti Frame.io ad Admin Console](adobe-admin-console/migrate-user-management-to-the-adobe-admin-console.md)
+  - [Accesso guest federato](/help/adobe-support-tools-guide/adobe-admin-console/federated-guest-access.md)
+  - [Applicazione del dominio per l&#39;autenticazione con restrizioni](/help/adobe-support-tools-guide/adobe-admin-console/domain-enforcement-for-restricted-authentication.md)
 - Supporto Adobe Workfront {#workfront}
   - [Domande frequenti](faq.md)
 - Supporto Adobe Commerce {#adobe-commerce-support}
