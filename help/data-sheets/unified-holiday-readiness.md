@@ -243,7 +243,7 @@ Durante il periodo di picco delle vendite durante le festività (da metà novemb
 
 ### Preparazione per la scalabilità
 
-Segui i consigli riportati nella guida [Pianificazione e pivot: un approccio strategico alla stagione di picco 2026](https://experienceleague.adobe.com/en/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"}, che fornisce strategie utilizzabili tramite Adobe Commerce (e strumenti Adobe Experience Cloud opzionali) per aiutarti a pianificare, eseguire il pivot e fornire esperienze cliente straordinarie durante il periodo dell’anno più impegnativo.
+Segui i consigli riportati nella guida [Pianificazione e pivot: un approccio strategico alla stagione di picco 2026](https://experienceleague.adobe.com/it/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"}, che fornisce strategie utilizzabili tramite Adobe Commerce (e strumenti Adobe Experience Cloud opzionali) per aiutarti a pianificare, eseguire il pivot e fornire esperienze cliente straordinarie durante il periodo dell’anno più impegnativo.
 
 ### Best practice
 
